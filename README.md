@@ -8,7 +8,7 @@ Welcome to my profile. Fancy a quick game? Everyone who visits plays the same ru
 
 <div align="center">
 
-<img src="game/frames/1-55.svg" alt="CORRIDOR 404 game view" width="640">
+<img src="game/frames/1-56.svg" alt="CORRIDOR 404 game view" width="640">
 
 </div>
 
@@ -27,6 +27,7 @@ Every move is a GitHub issue. Click an action, hit **Create**, and a GitHub Acti
 
 | Turn | Player | Move | Result |
 |---|---|---|---|
+| 56 | @Tomdatbenik | turn-right | You turn right. |
 | 55 | @Tomdatbenik | turn-right | You turn right. |
 | 54 | @brxndxndiaz | turn-right | You turn right. |
 | 53 | @Saleh-byt | turn-right | You turn right. |
@@ -34,9 +35,8 @@ Every move is a GitHub issue. Click an action, hit **Create**, and a GitHub Acti
 | 51 | @paul-is-online | turn-right | You turn right. |
 | 50 | @paul-is-online | turn-right | You turn right. |
 | 49 | @paul-is-online | forward | Bonk. There's a wall there. |
-| 48 | @paul-is-online | forward | Footsteps echo down the corridor. |
 
-**Top players:** @paul-is-online (42), @Tomdatbenik (7), @Shahram-73 (2), @Saleh-byt (2), @Samdatbenik (1)
+**Top players:** @paul-is-online (42), @Tomdatbenik (8), @Shahram-73 (2), @Saleh-byt (2), @Samdatbenik (1)
 
 **Runs:** 0 cleared · 0 lost
 

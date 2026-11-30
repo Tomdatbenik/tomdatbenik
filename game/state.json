@@ -1,7 +1,7 @@
 {
  "seed": 674084345,
  "players": {
-  "Tomdatbenik": 7,
+  "Tomdatbenik": 8,
   "Shahram-73": 2,
   "Samdatbenik": 1,
   "paul-is-online": 42,
@@ -13,6 +13,12 @@
  "best": null,
  "game_no": 1,
  "log": [
+  {
+   "turn": 56,
+   "user": "Tomdatbenik",
+   "action": "turn-right",
+   "msg": "You turn right."
+  },
   {
    "turn": 55,
    "user": "Tomdatbenik",
@@ -54,15 +60,9 @@
    "user": "paul-is-online",
    "action": "forward",
    "msg": "Bonk. There's a wall there."
-  },
-  {
-   "turn": 48,
-   "user": "paul-is-online",
-   "action": "forward",
-   "msg": "Footsteps echo down the corridor."
   }
  ],
- "turn": 55,
+ "turn": 56,
  "status": "playing",
  "kills": 3,
  "score": 310,
@@ -133,7 +133,7 @@
  "player": {
   "x": 12,
   "y": 5,
-  "dir": 7,
+  "dir": 0,
   "hp": 87,
   "ammo": 23
  },
